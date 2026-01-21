@@ -1,16 +1,23 @@
-# safety_app
+⚡ Electra Safety App
+Giyilebilir teknoloji ile yaşlı ve hasta güvenliğini sağlayan akıllı takip sistemi.
 
-A new Flutter project.
+🚀 Özellikler
+Düşme Algılama: İvmeölçer (MPU6050) verileriyle ani sarsıntıları tespit eder.
 
-## Getting Started
+Kritik Nabız Takibi: Nabız limit dışına çıktığında otomatik alarm verir.
 
-This project is a starting point for a Flutter application.
+Anlık Konum Bildirimi: Acil durumda Google Maps linki içeren profesyonel e-posta gönderir.
 
-A few resources to get you started if this is your first Flutter project:
+Brevo API Entegrasyonu: Güvenilir ve hızlı e-posta iletimi.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Canlı Grafikler: Nabız ve ivme verilerini gerçek zamanlı görselleştirir.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+🛠️ Kullanılan Teknolojiler
+Yazılım: Flutter (Dart), Brevo Transactional Email API.
+
+Donanım: ESP32, MPU6050, MAX30102 Nabız Sensörü.
+
+İletişim: Bluetooth Low Energy (BLE).
+
+
+BU PROJE YTÜ ELEKTRİK-ELEKTRONİK FAKÜLTESİ ÇOK DİSİLİNLİ TASARIM PROJESİ KAPSAMINDA GERÇEKLEŞTİRİLMİŞTİR.
